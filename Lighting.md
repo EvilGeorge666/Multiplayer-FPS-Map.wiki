@@ -1,0 +1,5 @@
+# Immersion and Theme
+Because my map is supposed to have a dark fantasy theme, I want to keep the map fairly dark. So, I used as little lighting as possible. However, I don't want to leave players in the dark, so I still had to make sure there is enough light so players can see. I also added torches to convey the medieval theme of the level. Originally, I was going to add only torches to the level, however, that made the map way to dark that you couldn't see anything
+
+# Guidance and Orientation
+I used lighting to guide the players by illuminating the focal points, such as the throne and fountain. The light is supposed to draw the players to that location. I also added lighting in the corners of hallways to guide the players through the hallways instead of just ignoring them. The torches are also meant to draw attention towards key locations. The torches in the main room lead up to the throne, making much more of an emphasis on the throne room. 
