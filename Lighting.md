@@ -1,5 +1,9 @@
 # Immersion and Theme
-Because my map is supposed to have a dark fantasy theme, I want to keep the map fairly dark. So, I used as little lighting as possible. However, I don't want to leave players in the dark, so I still had to make sure there is enough light so players can see. I also added torches to convey the medieval theme of the level. Originally, I was going to add only torches to the level, however, that made the map way to dark that you couldn't see anything
+Because my map is supposed to have a dark fantasy theme, I want to keep the map fairly dark. So, I used as little lighting as possible. However, I don't want to leave players in the dark, so I still had to make sure there is enough light so players can see. I also added torches to convey the medieval theme of the level. Originally, I was going to add only torches to the level, however, that made the map way to dark that you couldn't see anything.
+![Screenshot 2024-03-13 160553](https://github.com/EvilGeorge666/Multiplayer-FPS-Map/assets/97815658/9f96ad53-9d39-4aa5-970b-da4dda84f3f9)
+In this screenshot, you can see that I didn't add to much lighting to create a more dramatic and dark atmosphere to match the dark fantasy theme. I also added some torches to compliment the castle theme.
 
 # Guidance and Orientation
 I used lighting to guide the players by illuminating the focal points, such as the throne and fountain. The light is supposed to draw the players to that location. I also added lighting in the corners of hallways to guide the players through the hallways instead of just ignoring them. The torches are also meant to draw attention towards key locations. The torches in the main room lead up to the throne, making much more of an emphasis on the throne room. 
+![Screenshot 2024-03-13 160528](https://github.com/EvilGeorge666/Multiplayer-FPS-Map/assets/97815658/b66f7d54-1a0c-4c87-9442-1d0977eab4b3)
+In this screenshot, I added some backlighting to the throne to draw attention to it. I also added some torches leading up to the throne for the players attention to follow along.
