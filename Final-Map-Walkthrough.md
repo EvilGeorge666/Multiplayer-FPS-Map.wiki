@@ -1,4 +1,5 @@
 The Card Castle map for Quake is finally finished after several weeks of iteration and playtesting. The layout, textures, and lighting is finalized. The latest release of the map can be found here: 
+https://github.com/EvilGeorge666/Multiplayer-FPS-Map/releases/tag/v1.0.0
 
 ![Screenshot 2024-03-20 141950](https://github.com/EvilGeorge666/Multiplayer-FPS-Map/assets/97815658/946016a2-b42f-4c27-a985-cc9260c0644e)
 ![Screenshot 2024-03-20 142012](https://github.com/EvilGeorge666/Multiplayer-FPS-Map/assets/97815658/b6d80d78-cd9a-4c8e-9957-c27cf6580ad6)
