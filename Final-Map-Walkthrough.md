@@ -9,5 +9,5 @@ Screenshots of the map
 ![Screenshot 2024-03-20 142504](https://github.com/EvilGeorge666/Multiplayer-FPS-Map/assets/97815658/5e8fb1b1-c348-4636-82a7-b48231dfe165)
 Top down layout of the map.
 
-[![YouTube thumbnail](https://youtu.be/MYiVo-42Dm8)
+https://youtu.be/MYiVo-42Dm8
 YouTube video showcasing the map.
